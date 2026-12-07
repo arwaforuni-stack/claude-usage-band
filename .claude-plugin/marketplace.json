@@ -1,0 +1,7 @@
+{
+  "name": "claude-usage-band",
+  "owner": { "name": "arwaforuni-stack" },
+  "plugins": [
+    { "name": "usage-band", "source": "./plugins/usage-band", "description": "شريط يعرض نسبة استهلاك حدود Claude قبل إعادة التعيين" }
+  ]
+}

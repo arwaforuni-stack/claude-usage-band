@@ -1,0 +1,10 @@
+{
+  "name": "usage-band",
+  "version": "0.1.0",
+  "description": "شريط يعرض نسبة استهلاك حدود Claude قبل إعادة التعيين",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "arwaforuni-stack"
+  }
+}
